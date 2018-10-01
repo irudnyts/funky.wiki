@@ -9,6 +9,8 @@ write functions to describe vectors, data.frames, matrix
   5) show 5 max and 5 min values
   6) if categorical: counts table, proportions
   7) NAs number/proportion
+  8) list of type the variable can be coerced to.
+
 
 
 
